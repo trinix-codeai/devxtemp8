@@ -1,0 +1,10 @@
+
+> hotel-booking-frontend@0.0.0 build
+> tsc -b && vite build
+
+src/pages/HotelDetailsPage.tsx(1,21): error TS6133: 'useNavigate' is declared but its value is never read.
+src/pages/HotelDetailsPage.tsx(2,24): error TS6133: 'Wifi' is declared but its value is never read.
+src/pages/HotelDetailsPage.tsx(2,30): error TS6133: 'Coffee' is declared but its value is never read.
+src/pages/HotelDetailsPage.tsx(2,38): error TS6133: 'ChevronLeft' is declared but its value is never read.
+src/pages/HotelDetailsPage.tsx(85,38): error TS2304: Cannot find name 'Check'.
+src/pages/HotelDetailsPage.tsx(102,30): error TS2304: Cannot find name 'ShieldCheck'.
